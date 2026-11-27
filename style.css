@@ -1,0 +1,86 @@
+html { min-height: 100%; }
+body {
+    margin: 0;
+    padding: 40px 10px 70px;
+    min-height: 100vh;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    color: #d9dbe0;
+    background-color: #101216;
+    background-image: radial-gradient(ellipse at 50% 35%, #1b1e25 0%, #101216 65%);
+    background-attachment: fixed;
+}
+h1 {
+    font-size: 22px;
+    font-weight: 400;
+    letter-spacing: 6px;
+    color: #eceef2;
+    margin-bottom: 36px;
+    padding-bottom: 18px;
+    width: 420px;
+    margin-left: auto;
+    margin-right: auto;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+td {
+    color: #d9dbe0;
+    background: rgba(255, 255, 255, 0.04);
+    border-color: rgba(255, 255, 255, 0.10);
+    border-radius: 3px;
+    transition: filter 0.15s ease;
+}
+td:hover {
+    filter: brightness(1.15);
+}
+
+td:empty { border: none; background: none; filter: none; }
+tr.spacer td { height: 25px; border: none; background: none; filter: none; }
+
+.AlkaliMetal{
+
+    background-color: rgb(6, 6, 219);
+}
+
+.Lanthanides{
+
+    background-color:rgb(57, 121, 83);
+}
+.metalloids{
+
+    background-color: rgb(230, 230, 5);
+}
+.Halogens{
+
+    background-color: rgb(228, 127, 13);
+}
+.Transitionmetals{
+
+    background-color: rgb(5, 116, 124);
+}
+.othermetals{
+
+    background-color: rgb(6, 117, 15);
+}
+.Noblegases{
+
+    background-color: rgb(238, 78, 230);
+}
+.Actinides{
+
+    background-color: rgb(26, 114, 37);
+}
+.alkalineearthmetals{
+
+    background-color: rgb(18, 45, 104);
+}
+.nonmetals{
+
+    background-color: brown;
+}
+h2 {
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    color: #eceef2;
+    margin-top: 45px;
+    margin-bottom: 15px;
+}
